@@ -166,9 +166,10 @@ require __DIR__ . '/includes/layout-start.php';
         <button type="button" data-modal-close aria-label="Cerrar" class="text-2xl leading-none text-slate-400 hover:text-slate-700">&times;</button>
       </div>
       <div class="modal-body">
-        <img src="assets/img/imagen_iso_45001.png" width="612" height="791" alt="Certificación ISO 45001">
+        <iframe src="documentos/ISO_45001.pdf" title="Certificación ISO 45001" style="width:100%;height:70vh;border:0;border-radius:8px;"></iframe>
       </div>
       <div class="modal-footer">
+        <a href="documentos/ISO_45001.pdf" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="pages.nosotros.certOpenPdf">Abrir PDF</a>
         <button type="button" class="btn btn-secondary" data-modal-close>Cerrar</button>
       </div>
     </div>
@@ -181,9 +182,10 @@ require __DIR__ . '/includes/layout-start.php';
         <button type="button" data-modal-close aria-label="Cerrar" class="text-2xl leading-none text-slate-400 hover:text-slate-700">&times;</button>
       </div>
       <div class="modal-body">
-        <img src="assets/img/imagen_iso_140001.png" width="612" height="791" alt="Certificación ISO 14001">
+        <iframe src="documentos/ISO_14001.pdf" title="Certificación ISO 14001" style="width:100%;height:70vh;border:0;border-radius:8px;"></iframe>
       </div>
       <div class="modal-footer">
+        <a href="documentos/ISO_14001.pdf" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="pages.nosotros.certOpenPdf">Abrir PDF</a>
         <button type="button" class="btn btn-secondary" data-modal-close>Cerrar</button>
       </div>
     </div>
@@ -196,9 +198,10 @@ require __DIR__ . '/includes/layout-start.php';
         <button type="button" data-modal-close aria-label="Cerrar" class="text-2xl leading-none text-slate-400 hover:text-slate-700">&times;</button>
       </div>
       <div class="modal-body">
-        <img src="assets/img/imagen_iso_9001.png" width="612" height="791" alt="Certificación ISO 9001">
+        <iframe src="documentos/ISO_9001.pdf" title="Certificación ISO 9001" style="width:100%;height:70vh;border:0;border-radius:8px;"></iframe>
       </div>
       <div class="modal-footer">
+        <a href="documentos/ISO_9001.pdf" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="pages.nosotros.certOpenPdf">Abrir PDF</a>
         <button type="button" class="btn btn-secondary" data-modal-close>Cerrar</button>
       </div>
     </div>
